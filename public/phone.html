@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ojasgotbugs</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #000; }
+      iframe { position: absolute; left: 50%; top: 50%; width: 720px; height: 1280px; border: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- the reel is laid out for 720x1280; this shows all of it in any window -->
+    <iframe title="Garden reel"></iframe>
+    <script>
+      const frame = document.querySelector('iframe')
+      // real phones get the lighter version, so it stays smooth
+      frame.src = '/?reel&code' + (matchMedia('(pointer: coarse)').matches ? '&q=medium' : '')
+      const fit = () => { frame.style.transform = `translate(-50%, -50%) scale(${Math.min(innerWidth / 720, innerHeight / 1280)})` }
+      addEventListener('resize', fit)
+      fit()
+    </script>
+  </body>
+</html>
