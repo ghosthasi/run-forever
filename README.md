@@ -34,6 +34,8 @@ Add `&q=medium` or `&q=low` if it is slow.
 | timing of day and night | `src/night/tod.js` |
 | the code typed under the scene | `src/night/CodeEditor.jsx` |
 
-The base scene comes from another creator's garden project. The roses, lilies, sky, text and ending are my changes.
+## Credits
+
+This repo is inspired by [@arpita_techai](https://instagram.com/arpita_techai) and the Her Garden project in [creative-code-reels](https://github.com/Argupta99/creative-code-reels). The roses, lilies, sky, text and ending are my own version.
 
 Made with React Three Fiber and Three.js.
