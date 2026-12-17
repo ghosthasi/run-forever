@@ -36,6 +36,6 @@ Add `&q=medium` or `&q=low` if it is slow.
 
 ## Credits
 
-This repo is inspired by [@arpita_techai](https://instagram.com/arpita_techai) and the Her Garden project in [creative-code-reels](https://github.com/Argupta99/creative-code-reels). The roses, lilies, sky, text and ending are my own version.
+This repo is inspired by [@arpita_techai](https://instagram.com/arpita_techai). The roses, lilies, sky, text and ending are my own version.
 
 Made with React Three Fiber and Three.js.
