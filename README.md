@@ -36,6 +36,6 @@ Add `&q=medium` or `&q=low` if it is slow.
 
 ## Credits
 
-This repo is inspired by [@arpita_techai](https://instagram.com/arpita_techai). The roses, lilies, sky, text and ending are my own version.
+[@arpita_techai](https://instagram.com/arpita_techai) planted the first garden. I grew roses and lilies in it, changed the sky, and let it run forever.
 
 Made with React Three Fiber and Three.js.
